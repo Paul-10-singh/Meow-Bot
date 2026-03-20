@@ -1,0 +1,9 @@
+*.json
+!translations.json
+*.db
+*.sqlite
+prod.py
+counter.txt
+.idea/
+modmail.env
+config.json
